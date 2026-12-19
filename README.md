@@ -54,9 +54,9 @@ also built:
 
 **Some projects I've contributed to:**
 <!-- CONTRIBUTIONS-START -->
-* [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.1k⭐) — Hunyuan dense model inference regression fix.
+* [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.2k⭐) — Hunyuan dense model inference regression fix.
 * [JustVugg/colibri](https://github.com/JustVugg/colibri) (57.2k⭐) — Single-frame CPU VAE encoding for Qwen-Image.
-* [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) (56.5k⭐) — Snapshot schema fix to restore cursor-interactive element detection.
+* [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) (56.6k⭐) — Snapshot schema fix to restore cursor-interactive element detection.
 * [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) (3.5k⭐) — New-format W4A8 dynamic quantization support for linear layers.
 * [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve/) (2.9k⭐) — Prefix KV caching for faster multi-reference Qwen-Image editing.
 * [OSU-NLP-Group/TravelPlanner](https://github.com/OSU-NLP-Group/TravelPlanner) (581⭐) — Planner tool initialization fix to prevent duplicate instances.
