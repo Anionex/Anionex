@@ -54,7 +54,7 @@ also built:
 
 **Some projects I've contributed to:**
 <!-- CONTRIBUTIONS-START -->
-* [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.3k⭐) — Hunyuan dense model inference regression fix.
+* [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.4k⭐) — Hunyuan dense model inference regression fix.
 * [JustVugg/colibri](https://github.com/JustVugg/colibri) (57.4k⭐) — Single-frame CPU VAE encoding for Qwen-Image.
 * [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) (56.7k⭐) — Snapshot schema fix to restore cursor-interactive element detection.
 * [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) (3.6k⭐) — New-format W4A8 dynamic quantization support for linear layers.
